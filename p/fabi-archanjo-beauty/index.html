@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Fabi Archanjo Beauty — Sobrancelhas, Cílios &amp; Hair | Savassi, BH</title>
+  <meta name="description" content="Transformando sobrancelhas, cílios e cabelos na Savassi em Belo Horizonte. Design, Brow Lamination, Lash Lifting, Volume Brasileiro e tratamentos capilares. Nota 5.0 no Google." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --charcoal: #1E181A;
+      --mauve-dark: #5F424B;
+      --mauve: #8C6873;
+      --mauve-soft: #F4ECEF;
+      --gold: #C8A25F;
+      --gold-light: #E2C58E;
+      --cream: #FAF7F8;
+      --ink: #1E181A;
+      --ink-muted: #65565B;
+      --ink-on-dark: #FAF7F8;
+      --ink-on-dark-muted: #D5C6CB;
+      --hairline: rgba(30, 24, 26, 0.11);
+      --hairline-dark: rgba(200, 162, 95, 0.25);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .preview-ribbon {
+      background: #130F10;
+      border-bottom: 1px solid var(--hairline-dark);
+      color: var(--ink-on-dark-muted);
+      font-size: 0.8rem;
+      padding: 9px 16px;
+      text-align: center;
+    }
+    .preview-ribbon strong { color: var(--gold-light); font-weight: 600; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(30, 24, 26, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 24px; }
+    .brand { text-decoration: none; display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--gold-light); }
+    .brand-sub { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink-on-dark-muted); margin-top: 2px; }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a { text-decoration: none; color: var(--ink-on-dark-muted); font-size: 0.9rem; font-weight: 500; }
+    .nav-cta {
+      text-decoration: none; background: var(--gold); color: var(--charcoal);
+      padding: 10px 20px; border-radius: 999px; font-size: 0.875rem; font-weight: 700; white-space: nowrap;
+    }
+
+    .hero {
+      background: radial-gradient(circle at 80% 20%, rgba(140, 104, 115, 0.22), transparent 52%),
+                  var(--charcoal);
+      color: var(--ink-on-dark);
+      padding: 68px 0 88px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: center; }
+    .monogram {
+      display: inline-block; font-family: var(--font-display); font-size: 0.85rem;
+      letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-light);
+      border-bottom: 1px solid var(--hairline-dark); padding-bottom: 6px; margin-bottom: 20px;
+    }
+    .hero-title { font-family: var(--font-display); font-size: clamp(2.6rem, 4.6vw, 4.1rem); font-weight: 600; line-height: 1.07; margin-bottom: 20px; }
+    .hero-title em { font-style: italic; color: var(--gold-light); font-weight: 500; }
+    .hero-lead { font-size: 1.05rem; color: var(--ink-on-dark-muted); max-width: 52ch; margin-bottom: 32px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 32px; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; background: var(--gold); color: var(--charcoal);
+      padding: 15px 28px; border-radius: 999px; font-weight: 700; font-size: 0.95rem;
+    }
+    .btn-outline-light {
+      display: inline-flex; align-items: center;
+      text-decoration: none; border: 1px solid var(--hairline-dark); color: var(--ink-on-dark);
+      padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+    }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px; border-top: 1px solid var(--hairline-dark); font-size: 0.88rem; color: var(--ink-on-dark-muted); }
+
+    .hero-frame {
+      border-radius: 22px; overflow: hidden; border: 1px solid var(--hairline-dark);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.40); aspect-ratio: 4 / 5; background: #2B2225;
+    }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-caption { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 0.84rem; color: var(--ink-on-dark-muted); }
+    .hero-caption a { color: var(--gold-light); text-decoration: none; font-weight: 600; }
+
+    .section { padding: 88px 0; }
+    .section-mauve { background: var(--mauve-soft); }
+    .section-heading { font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.85rem); font-weight: 600; line-height: 1.12; margin-bottom: 14px; }
+    .section-heading em { font-style: italic; color: var(--mauve-dark); }
+    .section-copy { color: var(--ink-muted); max-width: 56ch; margin-bottom: 36px; }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card {
+      background: #FFF; border: 1px solid var(--hairline);
+      border-radius: 18px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+    }
+    .card-num { font-family: var(--font-display); font-size: 1.35rem; font-style: italic; color: var(--mauve); font-weight: 700; }
+    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--ink-muted); }
+    .card-link { text-decoration: none; color: var(--mauve-dark); font-weight: 700; font-size: 0.88rem; }
+
+    .savassi-box { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .rating-card {
+      background: var(--charcoal); color: var(--ink-on-dark);
+      padding: 40px; border-radius: 22px; border: 1px solid var(--hairline-dark);
+    }
+    .rating-big { font-family: var(--font-display); font-size: 3.4rem; font-weight: 700; color: var(--gold-light); line-height: 1; margin-bottom: 10px; }
+
+    .location-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 44px; align-items: center; }
+    .info-list { display: grid; gap: 18px; margin-top: 24px; }
+    .info-item dt { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--mauve-dark); font-weight: 700; margin-bottom: 4px; }
+    .info-item dd { font-size: 0.98rem; }
+    .info-item a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .map-shell { border-radius: 20px; overflow: hidden; border: 1px solid var(--hairline); height: 360px; background: var(--mauve-soft); }
+    .map-shell iframe { width: 100%; height: 100%; border: 0; }
+
+    footer { background: #130F10; color: var(--ink-on-dark-muted); padding: 28px 0; font-size: 0.86rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--ink-on-dark-muted); text-decoration: none; }
+
+    .wa-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      background: #1E9E52; color: #FFF; text-decoration: none;
+      padding: 13px 20px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .savassi-box, .location-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 44px 0 64px; }
+      .section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Prévia exclusiva criada pela <strong>HR Web Design</strong> sob medida para <strong>@fabiarchanjosobrancelhas</strong>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#">
+        <span class="brand-name">Fabi Archanjo</span>
+        <span class="brand-sub">Beauty · Savassi BH</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Especialidades</a></li>
+        <li><a href="#savassi">Savassi</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+      <a class="nav-cta" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Savassi." target="_blank" rel="noopener">
+        Agendar horário
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="monogram">FA · Savassi · Belo Horizonte</span>
+          <h1 class="hero-title">
+            Sobrancelhas, cílios e cabelos para <em>realçar sua beleza natural.</em>
+          </h1>
+          <p class="hero-lead">
+            No coração da Savassi, um atendimento completo que une visagismo em sobrancelhas, Brow Lamination, Lash Lifting, extensão de cílios e cuidados capilares com padrão 5 estrelas.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-gold" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Quero%20agendar%20meu%20atendimento%20na%20Savassi." target="_blank" rel="noopener">
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn-outline-light" href="#servicos">Conhecer serviços</a>
+          </div>
+          <div class="hero-meta">
+            <span>★ 5.0 (69 avaliações no Google)</span>
+            <span>Edifício Diamand Arch · Savassi</span>
+            <span>@fabiarchanjosobrancelhas</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-frame">
+            <img src="img/hero.jpg" alt="Sobrancelhas desenhadas, cílios e cabelos saudáveis — Fabi Archanjo Beauty Savassi BH" />
+          </div>
+          <div class="hero-caption">
+            <span>Sobrancelhas · Cílios · Hair</span>
+            <a href="https://www.instagram.com/fabiarchanjosobrancelhas/" target="_blank" rel="noopener">@fabiarchanjosobrancelhas &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <h2 class="section-heading">Beleza completa em <em>um só lugar</em></h2>
+        <p class="section-copy">
+          Protocolos personalizados para o olhar e para os fios, respeitando a saúde e a harmonia natural de cada cliente.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <span class="card-num">01</span>
+              <h3>Sobrancelhas &amp; Brow Lamination</h3>
+              <p>Design estratégico, linha egípcia e Brow Lamination para fios alinhados, simétricos e naturais.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Quero%20agendar%20Sobrancelhas%20ou%20Brow%20Lamination." target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">02</span>
+              <h3>Lash Lifting &amp; Volume Brasileiro</h3>
+              <p>Curvatura natural ou extensão leve para destacar o olhar com praticidade no dia a dia.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Quero%20agendar%20C%C3%ADlios." target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">03</span>
+              <h3>Hair &amp; Terapia Capilar</h3>
+              <p>Realinhamento, coloração, hidratação profunda e velaterapia para fios brilhantes e saudáveis.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Quero%20saber%20sobre%20atendimento%20capilar." target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="savassi" class="section section-mauve">
+      <div class="container savassi-box">
+        <div class="rating-card">
+          <div class="rating-big">5.0 ★</div>
+          <p style="color: var(--ink-on-dark); font-weight: 600; margin-bottom: 8px;">69 avaliações 5 estrelas no Google</p>
+          <p style="color: var(--ink-on-dark-muted); font-size: 0.94rem;">
+            Localização privilegiada na Av. Getúlio Vargas, na Savassi, com atendimento personalizado e horário reservado.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="section-heading">Experiência exclusiva <em>na Savassi</em></h2>
+          <p class="section-copy">
+            No Edifício Diamand Arch, você encontra um espaço acolhedor para cuidar das sobrancelhas, dos cílios e dos cabelos com tranquilidade e resultado duradouro.
+          </p>
+          <a class="btn-gold" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Quero%20reservar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener">
+            Reservar horário no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div class="container location-grid">
+        <div>
+          <h2 class="section-heading">Onde <em>atendemos</em></h2>
+          <p class="section-copy" style="margin-bottom: 12px;">
+            Fácil acesso na Savassi / Funcionários em Belo Horizonte.
+          </p>
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>Endereço</dt>
+              <dd>Av. Getúlio Vargas, 874 — Edifício Diamand Arch<br />Funcionários (Savassi), Belo Horizonte — MG, 30112-021</dd>
+            </div>
+            <div class="info-item">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/5531988215863" target="_blank" rel="noopener">(31) 98821-5863</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/fabiarchanjosobrancelhas/" target="_blank" rel="noopener">@fabiarchanjosobrancelhas</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-shell">
+          <iframe
+            title="Mapa da Fabi Archanjo Beauty na Savassi, BH"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Av.+Getulio+Vargas,+874,+Funcionarios,+Belo+Horizonte+-+MG&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Fabi Archanjo Beauty · Savassi, Belo Horizonte</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/fabiarchanjosobrancelhas/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/5531988215863" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5531988215863?text=Ol%C3%A1%20Fabi!%20Vi%20o%20site%20e%20gostaria%20de%20agendar." target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Jéssica Veloso Beauty — Designer de Sobrancelhas &amp; Lash Lifting | Vista Alegre, BH</title>
+  <meta name="description" content="Especialista em sobrancelhas há 4 anos em Belo Horizonte. Design, henna, Brow Lamination, Lash Lifting e Spa Labial com nota 4.9 no Google." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --wine: #6E1A2E;
+      --wine-dark: #4D101F;
+      --wine-soft: #F9EFF2;
+      --white: #FFFFFF;
+      --charcoal: #191617;
+      --ink: #191617;
+      --ink-muted: #5E5457;
+      --ink-on-dark: #FDF9FA;
+      --ink-on-dark-muted: #DFC8CE;
+      --hairline: rgba(25, 22, 23, 0.11);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .preview-ribbon {
+      background: var(--charcoal);
+      color: var(--ink-on-dark-muted);
+      font-size: 0.8rem;
+      padding: 9px 16px;
+      text-align: center;
+    }
+    .preview-ribbon strong { color: #F5BFC9; font-weight: 600; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 24px; }
+    .brand { text-decoration: none; display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--wine); }
+    .brand-sub { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--ink-muted); font-weight: 700; margin-top: 2px; }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a { text-decoration: none; color: var(--ink-muted); font-size: 0.9rem; font-weight: 500; }
+    .nav-cta {
+      text-decoration: none; background: var(--wine); color: #FFF;
+      padding: 10px 20px; border-radius: 999px; font-size: 0.875rem; font-weight: 600; white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--wine-dark); }
+
+    .hero { padding: 64px 0 88px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: center; }
+    .eyebrow {
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.14em;
+      color: var(--wine); background: var(--wine-soft);
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+    }
+    .hero-title { font-family: var(--font-display); font-size: clamp(2.6rem, 4.6vw, 4.1rem); font-weight: 600; line-height: 1.06; margin-bottom: 20px; }
+    .hero-title em { font-style: italic; color: var(--wine); font-weight: 500; }
+    .hero-lead { font-size: 1.05rem; color: var(--ink-muted); max-width: 52ch; margin-bottom: 32px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 32px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; background: var(--wine); color: #FFF;
+      padding: 15px 28px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+    }
+    .btn-primary:hover { background: var(--wine-dark); }
+    .btn-outline {
+      display: inline-flex; align-items: center;
+      text-decoration: none; border: 1.5px solid var(--hairline); color: var(--ink);
+      padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+    }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px; border-top: 1px solid var(--hairline); font-size: 0.88rem; color: var(--ink-muted); }
+    .hero-meta strong { color: var(--ink); }
+
+    .hero-frame {
+      border-radius: 24px; overflow: hidden; border: 1px solid var(--hairline);
+      box-shadow: 0 24px 56px rgba(110, 26, 46, 0.12); aspect-ratio: 4 / 5; background: var(--wine-soft);
+    }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-caption { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 0.84rem; color: var(--ink-muted); }
+    .hero-caption a { color: var(--wine); text-decoration: none; font-weight: 600; }
+
+    .section { padding: 88px 0; }
+    .section-wine-soft { background: var(--wine-soft); }
+    .section-dark { background: var(--wine-dark); color: var(--ink-on-dark); }
+    .section-heading { font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.85rem); font-weight: 600; line-height: 1.12; margin-bottom: 14px; }
+    .section-heading em { font-style: italic; color: var(--wine); }
+    .section-dark .section-heading em { color: #F5BFC9; }
+    .section-copy { color: var(--ink-muted); max-width: 56ch; margin-bottom: 36px; }
+    .section-dark .section-copy { color: var(--ink-on-dark-muted); }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card {
+      background: #FFF; border: 1px solid var(--hairline);
+      border-radius: 18px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+    }
+    .card-num { font-family: var(--font-display); font-size: 1.35rem; font-style: italic; color: var(--wine); font-weight: 700; }
+    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--ink-muted); }
+    .card-link { text-decoration: none; color: var(--wine); font-weight: 700; font-size: 0.88rem; }
+
+    .split-box { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .stat-big { font-family: var(--font-display); font-size: 3.4rem; font-weight: 700; color: #F5BFC9; line-height: 1; margin-bottom: 10px; }
+
+    .location-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 44px; align-items: center; }
+    .info-list { display: grid; gap: 18px; margin-top: 24px; }
+    .info-item dt { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--wine); font-weight: 700; margin-bottom: 4px; }
+    .info-item dd { font-size: 0.98rem; }
+    .info-item a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .map-shell { border-radius: 20px; overflow: hidden; border: 1px solid var(--hairline); height: 360px; background: var(--wine-soft); }
+    .map-shell iframe { width: 100%; height: 100%; border: 0; }
+
+    footer { background: var(--charcoal); color: var(--ink-on-dark-muted); padding: 28px 0; font-size: 0.86rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--ink-on-dark-muted); text-decoration: none; }
+
+    .wa-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      background: #1E9E52; color: #FFF; text-decoration: none;
+      padding: 13px 20px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .split-box, .location-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 44px 0 64px; }
+      .section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Prévia exclusiva criada pela <strong>HR Web Design</strong> sob medida para <strong>@jeveloso.beauty</strong>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#">
+        <span class="brand-name">Jéssica Veloso</span>
+        <span class="brand-sub">Beauty · Sobrancelhas BH</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Procedimentos</a></li>
+        <li><a href="#sobre">Experiência</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+      <a class="nav-cta" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">
+        Agende seu momento
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Especialista há 4 anos · Vista Alegre, BH</span>
+          <h1 class="hero-title">
+            Sobrancelhas e cílios com <em>harmonia e elegância.</em>
+          </h1>
+          <p class="hero-lead">
+            Design personalizado, Brow Lamination, Lash Lifting, Henna, Reconstrução e Spa Labial no Vista Alegre. Atendimento dedicado para valorizar os traços naturais do seu rosto.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn-outline" href="#servicos">Ver procedimentos</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>4.9 ★</strong> (69 avaliações no Google)</span>
+            <span><strong>Formação</strong> Start Beauty</span>
+            <span><strong>Vista Alegre</strong> · BH</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-frame">
+            <img src="img/hero.jpg" alt="Sobrancelhas alinhadas e Lash Lifting — Jéssica Veloso Beauty BH" />
+          </div>
+          <div class="hero-caption">
+            <span>Sobrancelhas · Lash Lifting · Spa Labial</span>
+            <a href="https://www.instagram.com/jeveloso.beauty/" target="_blank" rel="noopener">@jeveloso.beauty &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section section-wine-soft">
+      <div class="container">
+        <h2 class="section-heading">Protocolos para realçar <em>sua expressão</em></h2>
+        <p class="section-copy">
+          Cuidados completos de sobrancelhas, cílios e lábios com hora marcada e atenção a cada detalhe.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <span class="card-num">01</span>
+              <h3>Design, Coloração &amp; Henna</h3>
+              <p>Mapeamento sob medida com foco em simetria, além de reconstrução para recuperar o volume natural dos fios.</p>
+            </div>
+            <a class="card-link" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">02</span>
+              <h3>Brow Lamination &amp; Lash Lifting</h3>
+              <p>Alinhamento elegante das sobrancelhas e curvatura natural dos cílios sem necessidade de extensão.</p>
+            </div>
+            <a class="card-link" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">03</span>
+              <h3>Spa Labial &amp; Epilação de Buço</h3>
+              <p>Hidratação profunda e renovação para lábios macios, além de acabamento delicado na região facial.</p>
+            </div>
+            <a class="card-link" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section-dark">
+      <div class="container split-box">
+        <div>
+          <div class="stat-big">4.9 ★</div>
+          <p style="color: var(--ink-on-dark); font-weight: 600; font-size: 1.05rem;">
+            69 avaliações reais no Google Maps com retorno próximo às clientes
+          </p>
+        </div>
+        <div>
+          <h2 class="section-heading">Um momento reservado <em>só para você</em></h2>
+          <p class="section-copy">
+            Com 4 anos de experiência e formação Start Beauty, o atendimento no Vista Alegre une técnica atualizada e cuidado acolhedor.
+          </p>
+          <a class="btn-primary" style="background: #FFF; color: var(--wine-dark);" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">
+            Reservar meu momento
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div class="container location-grid">
+        <div>
+          <h2 class="section-heading">Visite no <em>Vista Alegre</em></h2>
+          <p class="section-copy" style="margin-bottom: 12px;">
+            Atendimento com hora marcada em Belo Horizonte.
+          </p>
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>Endereço</dt>
+              <dd>R. Pastor Belmiro Amorim, 310 — Vista Alegre<br />Belo Horizonte — MG, CEP 30516-250</dd>
+            </div>
+            <div class="info-item">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/5531993119493" target="_blank" rel="noopener">(31) 99311-9493</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/jeveloso.beauty/" target="_blank" rel="noopener">@jeveloso.beauty</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-shell">
+          <iframe
+            title="Mapa do Studio Jéssica Veloso no Vista Alegre, BH"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=R.+Pastor+Belmiro+Amorim,+310,+Vista+Alegre,+Belo+Horizonte+-+MG&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Jéssica Veloso Beauty · Sobrancelhas BH</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/jeveloso.beauty/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://contate.me/jevelosobeauty" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
