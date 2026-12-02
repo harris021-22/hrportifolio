@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Luiza Paula | Personal Nail — Especialista em Alongamentos no Floramar, BH</title>
+  <meta name="description" content="Mais de 36 anos de experiência em manicure, pedicure e alongamentos em Molde F1 no Floramar, Belo Horizonte. Nota 4.9 no Google." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #0C0B0A;
+      --charcoal: #171513;
+      --gold: #D4AF37;
+      --gold-soft: #ECD37B;
+      --ivory: #FAF8F4;
+      --ivory-warm: #F1ECE2;
+      --ink: #141210;
+      --ink-muted: #5C554C;
+      --ink-on-dark: #FAF8F4;
+      --ink-on-dark-muted: #C8C0B4;
+      --hairline: rgba(20, 18, 16, 0.12);
+      --hairline-dark: rgba(212, 175, 55, 0.25);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .preview-ribbon {
+      background: #060605;
+      border-bottom: 1px solid var(--hairline-dark);
+      color: var(--ink-on-dark-muted);
+      font-size: 0.8rem;
+      padding: 9px 16px;
+      text-align: center;
+    }
+    .preview-ribbon strong { color: var(--gold-soft); font-weight: 600; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(12, 11, 10, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+    .nav-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 76px; gap: 24px;
+    }
+    .brand { text-decoration: none; display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name {
+      font-family: var(--font-display); font-size: 1.55rem; font-weight: 700;
+      color: var(--gold-soft); letter-spacing: 0.04em;
+    }
+    .brand-sub {
+      font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.18em;
+      color: var(--ink-on-dark-muted); margin-top: 2px;
+    }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a {
+      text-decoration: none; color: var(--ink-on-dark-muted); font-size: 0.9rem; font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--gold-soft); }
+    .nav-cta {
+      text-decoration: none; background: var(--gold); color: #0C0B0A;
+      padding: 10px 20px; border-radius: 999px; font-size: 0.875rem; font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .hero {
+      background: radial-gradient(circle at 82% 22%, rgba(212, 175, 55, 0.13), transparent 48%),
+                  var(--obsidian);
+      color: var(--ink-on-dark);
+      padding: 68px 0 88px;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: center;
+    }
+    .crest-label {
+      display: inline-block; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--gold-soft); border: 1px solid var(--hairline-dark);
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 22px; font-weight: 600;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+      font-weight: 600; line-height: 1.07; margin-bottom: 20px;
+    }
+    .hero-title em { font-style: italic; color: var(--gold-soft); font-weight: 500; }
+    .hero-lead {
+      font-size: 1.05rem; color: var(--ink-on-dark-muted); max-width: 52ch; margin-bottom: 32px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 32px; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; background: var(--gold); color: #0C0B0A;
+      padding: 15px 28px; border-radius: 999px; font-weight: 700; font-size: 0.95rem;
+    }
+    .btn-gold:hover { background: var(--gold-soft); }
+    .btn-outline-light {
+      display: inline-flex; align-items: center;
+      text-decoration: none; border: 1px solid var(--hairline-dark); color: var(--ink-on-dark);
+      padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+    }
+    .hero-meta {
+      display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px;
+      border-top: 1px solid var(--hairline-dark);
+      font-size: 0.88rem; color: var(--ink-on-dark-muted);
+    }
+
+    .hero-frame {
+      border-radius: 22px; overflow: hidden; border: 1px solid var(--hairline-dark);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+      aspect-ratio: 4 / 5; background: var(--charcoal);
+    }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-caption {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 12px; font-size: 0.84rem; color: var(--ink-on-dark-muted);
+    }
+    .hero-caption a { color: var(--gold-soft); text-decoration: none; font-weight: 600; }
+
+    .section { padding: 88px 0; }
+    .section-warm { background: var(--ivory-warm); }
+    .section-heading {
+      font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.85rem);
+      font-weight: 600; line-height: 1.12; margin-bottom: 14px;
+    }
+    .section-heading em { font-style: italic; color: #8A6D1B; }
+    .section-copy { color: var(--ink-muted); max-width: 56ch; margin-bottom: 36px; }
+
+    .cards-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    }
+    .card {
+      background: #FFF; border: 1px solid var(--hairline);
+      border-radius: 18px; padding: 28px; display: flex; flex-direction: column;
+      justify-content: space-between; gap: 18px;
+    }
+    .card-num {
+      font-family: var(--font-display); font-size: 1.35rem; font-style: italic;
+      color: #9A7B20; font-weight: 700;
+    }
+    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--ink-muted); }
+    .card-link { text-decoration: none; color: #8A6D1B; font-weight: 700; font-size: 0.88rem; }
+
+    .legacy-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    }
+    .legacy-box {
+      background: var(--obsidian); color: var(--ink-on-dark);
+      padding: 40px; border-radius: 22px; border: 1px solid var(--hairline-dark);
+    }
+    .legacy-years {
+      font-family: var(--font-display); font-size: 3.6rem; font-weight: 700;
+      color: var(--gold-soft); line-height: 1; margin-bottom: 10px;
+    }
+
+    .location-grid {
+      display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 44px; align-items: center;
+    }
+    .info-list { display: grid; gap: 18px; margin-top: 24px; }
+    .info-item dt {
+      font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em;
+      color: #8A6D1B; font-weight: 700; margin-bottom: 4px;
+    }
+    .info-item dd { font-size: 0.98rem; }
+    .info-item a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .map-shell {
+      border-radius: 20px; overflow: hidden; border: 1px solid var(--hairline);
+      height: 360px; background: var(--ivory-warm);
+    }
+    .map-shell iframe { width: 100%; height: 100%; border: 0; }
+
+    footer {
+      background: var(--obsidian); color: var(--ink-on-dark-muted);
+      padding: 28px 0; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--ink-on-dark-muted); text-decoration: none; }
+
+    .wa-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      background: #1E9E52; color: #FFF; text-decoration: none;
+      padding: 13px 20px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .legacy-grid, .location-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 44px 0 64px; }
+      .section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Prévia exclusiva criada pela <strong>HR Web Design</strong> sob medida para <strong>@alongamentonailsluizapaula</strong>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#">
+        <span class="brand-name">LUIZA PAULA</span>
+        <span class="brand-sub">Personal Nail · Floramar BH</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Especialidades</a></li>
+        <li><a href="#experiencia">36+ Anos</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+      <a class="nav-cta" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">
+        Agendar horário
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="crest-label">36+ anos de experiência · Floramar, BH</span>
+          <h1 class="hero-title">
+            Unhas incríveis para <em>mulheres incríveis.</em>
+          </h1>
+          <p class="hero-lead">
+            Especialista em alongamentos com Molde F1, manicure, pedicure e cutilagem de alta precisão. Mais de três décadas unindo técnica apurada, esterilização rigorosa e acabamento luxuoso.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-gold" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn-outline-light" href="#servicos">Ver especialidades</a>
+          </div>
+          <div class="hero-meta">
+            <span>★ 4.9 (194 avaliações no Google)</span>
+            <span>3.500+ trabalhos publicados</span>
+            <span>Esterilização em autoclave</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-frame">
+            <img src="img/hero.jpg" alt="Alongamento de unhas amendoado perolado com acabamento luxuoso — Luiza Paula Personal Nail BH" />
+          </div>
+          <div class="hero-caption">
+            <span>Molde F1 · Manicure · Pedicure</span>
+            <a href="https://www.instagram.com/alongamentonailsluizapaula/" target="_blank" rel="noopener">@alongamentonailsluizapaula &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <h2 class="section-heading">Especialidades da <em>Personal Nail</em></h2>
+        <p class="section-copy">
+          Cada atendimento é realizado com foco em durabilidade, conforto e biossegurança para valorizar suas mãos e pés.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <span class="card-num">01</span>
+              <h3>Alongamento em Molde F1</h3>
+              <p>Estrutura fina, simétrica e resistente em formatos amendoado, quadrado ou clássico, com acabamento natural e efeito perolado.</p>
+            </div>
+            <a class="card-link" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">02</span>
+              <h3>Manutenção &amp; Renovação</h3>
+              <p>Nivelamento técnico e reposição de estrutura para manter seu alongamento sempre impecável e saudável.</p>
+            </div>
+            <a class="card-link" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">03</span>
+              <h3>Manicure, Pedicure &amp; Cutilagem</h3>
+              <p>Cuidado tradicional refinado com 36+ anos de domínio técnico e instrumental 100% esterilizado.</p>
+            </div>
+            <a class="card-link" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section section-warm">
+      <div class="container legacy-grid">
+        <div class="legacy-box">
+          <div class="legacy-years">36+ anos</div>
+          <p style="font-size: 1.05rem; color: var(--ink-on-dark); font-weight: 600; margin-bottom: 10px;">
+            De trajetória dedicada à beleza e saúde das unhas
+          </p>
+          <p style="color: var(--ink-on-dark-muted); font-size: 0.94rem;">
+            194 avaliações no Google com média 4.9 ★ e mais de 3.500 registros de atendimentos reais no Instagram.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="section-heading">Tradição, higiene e <em>acabamento de alto padrão</em></h2>
+          <p class="section-copy">
+            Da preparação cuidadosa da cutícula à esterilização completa de cada ferramenta, o atendimento no Floramar une segurança e elegância para você se sentir confiante em qualquer ocasião.
+          </p>
+          <a class="btn-gold" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">
+            Reservar meu horário no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div class="container location-grid">
+        <div>
+          <h2 class="section-heading">Atendimento no <em>Floramar</em></h2>
+          <p class="section-copy" style="margin-bottom: 12px;">
+            Atendimento com hora marcada até 19h no bairro Floramar, em Belo Horizonte.
+          </p>
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>Endereço</dt>
+              <dd>R. Profa. Gabriela Varela, 63 — Floramar<br />Belo Horizonte — MG, CEP 31840-480</dd>
+            </div>
+            <div class="info-item">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">(31) 99521-3648</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/alongamentonailsluizapaula/" target="_blank" rel="noopener">@alongamentonailsluizapaula</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-shell">
+          <iframe
+            title="Mapa do Studio Luiza Paula no Floramar, BH"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=R.+Profa.+Gabriela+Varela,+63,+Floramar,+Belo+Horizonte+-+MG&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Luiza Paula · Personal Nail BH</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/alongamentonailsluizapaula/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://api.whatsapp.com/send?phone=55031995213648" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>

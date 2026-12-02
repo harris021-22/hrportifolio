@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Loly Nails — 10 Anos Transformando Unhas em Arte | Centro, BH</title>
+  <meta name="description" content="Atendimento personalizado e exclusivo com hora marcada no Centro de Belo Horizonte. Unhas de gel, nail art e alongamento com nota 5.0 no Google." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #FCF8F9;
+      --blush-soft: #F5E8EC;
+      --mauve: #8F5265;
+      --mauve-dark: #6D394A;
+      --mauve-light: #C68FA0;
+      --ink: #2A1B20;
+      --ink-muted: #6C555D;
+      --dark: #25151B;
+      --ink-on-dark: #FDF9FA;
+      --ink-on-dark-muted: #DCC7CE;
+      --hairline: rgba(42, 27, 32, 0.11);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .preview-ribbon {
+      background: #1B0F13;
+      color: var(--ink-on-dark-muted);
+      font-size: 0.8rem;
+      padding: 9px 16px;
+      text-align: center;
+    }
+    .preview-ribbon strong { color: #F2C9D5; font-weight: 600; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(252, 248, 249, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .nav-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 76px; gap: 24px;
+    }
+    .brand { text-decoration: none; display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name {
+      font-family: var(--font-display); font-size: 1.7rem; font-weight: 700;
+      color: var(--mauve-dark); letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.16em;
+      color: var(--ink-muted); font-weight: 600; margin-top: 2px;
+    }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a {
+      text-decoration: none; color: var(--ink-muted); font-size: 0.9rem; font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--mauve-dark); }
+    .nav-cta {
+      text-decoration: none; background: var(--mauve); color: #FFF;
+      padding: 10px 20px; border-radius: 999px; font-size: 0.875rem; font-weight: 600;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--mauve-dark); }
+
+    .hero { padding: 64px 0 88px; }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: center;
+    }
+    .eyebrow {
+      display: inline-block; font-size: 0.76rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.14em;
+      color: var(--mauve-dark); background: var(--blush-soft);
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+      font-weight: 600; line-height: 1.06; margin-bottom: 20px;
+    }
+    .hero-title em { font-style: italic; color: var(--mauve); font-weight: 500; }
+    .hero-lead {
+      font-size: 1.05rem; color: var(--ink-muted); max-width: 52ch; margin-bottom: 32px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 32px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; background: var(--mauve-dark); color: #FFF;
+      padding: 15px 28px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+    }
+    .btn-primary:hover { background: var(--mauve); }
+    .btn-outline {
+      display: inline-flex; align-items: center;
+      text-decoration: none; border: 1.5px solid var(--hairline); color: var(--ink);
+      padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+      background: #FFF;
+    }
+    .hero-meta {
+      display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px;
+      border-top: 1px solid var(--hairline);
+      font-size: 0.88rem; color: var(--ink-muted);
+    }
+    .hero-meta strong { color: var(--ink); }
+
+    .hero-frame {
+      border-radius: 24px; overflow: hidden; border: 1px solid var(--hairline);
+      box-shadow: 0 24px 56px rgba(109, 57, 74, 0.12);
+      aspect-ratio: 4 / 5; background: var(--blush-soft);
+    }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-caption {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 12px; font-size: 0.84rem; color: var(--ink-muted);
+    }
+    .hero-caption a { color: var(--mauve-dark); text-decoration: none; font-weight: 600; }
+
+    .section { padding: 88px 0; }
+    .section-blush { background: var(--blush-soft); }
+    .section-dark { background: var(--dark); color: var(--ink-on-dark); }
+    .section-heading {
+      font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.85rem);
+      font-weight: 600; line-height: 1.12; margin-bottom: 14px;
+    }
+    .section-heading em { font-style: italic; color: var(--mauve); }
+    .section-dark .section-heading em { color: #F2C9D5; }
+    .section-copy { color: var(--ink-muted); max-width: 56ch; margin-bottom: 36px; }
+    .section-dark .section-copy { color: var(--ink-on-dark-muted); }
+
+    .cards-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    }
+    .card {
+      background: #FFF; border: 1px solid var(--hairline);
+      border-radius: 18px; padding: 28px; display: flex; flex-direction: column;
+      justify-content: space-between; gap: 18px;
+    }
+    .card-num {
+      font-family: var(--font-display); font-size: 1.35rem; font-style: italic;
+      color: var(--mauve); font-weight: 700;
+    }
+    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--ink-muted); }
+    .card-link { text-decoration: none; color: var(--mauve-dark); font-weight: 700; font-size: 0.88rem; }
+
+    .story-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    }
+    .story-stat {
+      font-family: var(--font-display); font-size: 3.4rem; font-weight: 700;
+      color: #F2C9D5; line-height: 1; margin-bottom: 10px;
+    }
+
+    .location-grid {
+      display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 44px; align-items: center;
+    }
+    .info-list { display: grid; gap: 18px; margin-top: 24px; }
+    .info-item dt {
+      font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em;
+      color: var(--mauve-dark); font-weight: 700; margin-bottom: 4px;
+    }
+    .info-item dd { font-size: 0.98rem; }
+    .info-item a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .map-shell {
+      border-radius: 20px; overflow: hidden; border: 1px solid var(--hairline);
+      height: 360px; background: var(--blush-soft);
+    }
+    .map-shell iframe { width: 100%; height: 100%; border: 0; }
+
+    footer {
+      background: #1B0F13; color: var(--ink-on-dark-muted);
+      padding: 28px 0; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--ink-on-dark-muted); text-decoration: none; }
+
+    .wa-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      background: #1E9E52; color: #FFF; text-decoration: none;
+      padding: 13px 20px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .story-grid, .location-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 44px 0 64px; }
+      .section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Prévia exclusiva criada pela <strong>HR Web Design</strong> sob medida para <strong>@loly_nails2000</strong>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#">
+        <span class="brand-name">Loly Nails</span>
+        <span class="brand-sub">Centro · Belo Horizonte</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#historia">10 Anos de Arte</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+      <a class="nav-cta" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Loly%20Nails%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+        Agendar horário
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">10 anos transformando unhas em arte · Centro BH</span>
+          <h1 class="hero-title">
+            Atendimento exclusivo, delicado e <em>com a sua personalidade.</em>
+          </h1>
+          <p class="hero-lead">
+            Na Loly Nails, cada horário é reservado especialmente para você. Há uma década no Centro de Belo Horizonte entregando unhas de gel, alongamentos e nail art personalizada com nota máxima no Google.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Loly%20Nails." target="_blank" rel="noopener">
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn-outline" href="#servicos">Conhecer serviços</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>5.0 ★</strong> (59 avaliações no Google)</span>
+            <span><strong>2,6 mil+</strong> seguidores no Instagram</span>
+            <span><strong>Rua da Bahia</strong> · Centro BH</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-frame">
+            <img src="img/hero.jpg" alt="Unhas em gel delicadas em tons rosados e brilho suave — Loly Nails Centro BH" />
+          </div>
+          <div class="hero-caption">
+            <span>Unhas de Gel · Nail Art · Alongamento</span>
+            <a href="https://www.instagram.com/loly_nails2000/" target="_blank" rel="noopener">@loly_nails2000 &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section section-blush">
+      <div class="container">
+        <h2 class="section-heading">Feito sob medida para <em>suas mãos</em></h2>
+        <p class="section-copy">
+          Do clássico delicado às decorações exclusivas, cada detalhe é criado com hora marcada e atenção total a você.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <span class="card-num">01</span>
+              <h3>Alongamento &amp; Unhas de Gel</h3>
+              <p>Formatos amendoado e quadrado com leveza, resistência e curvatura natural para durar semanas.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20Unhas%20de%20Gel." target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">02</span>
+              <h3>Nail Art Personalizada</h3>
+              <p>Francesinhas modernas, brilhos sutis, animal print e composições artísticas pensadas para o seu estilo.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Quero%20saber%20sobre%20Nail%20Art%20Personalizada." target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">03</span>
+              <h3>Atendimento com Hora Marcada</h3>
+              <p>Sem pressa e sem espera: horário individual focado em conforto, higiene e acabamento impecável.</p>
+            </div>
+            <a class="card-link" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20dispon%C3%ADveis." target="_blank" rel="noopener">Consultar agenda &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="historia" class="section section-dark">
+      <div class="container story-grid">
+        <div>
+          <div class="story-stat">10 anos</div>
+          <p style="color: var(--ink-on-dark); font-weight: 600; font-size: 1.05rem;">
+            Transformando unhas em arte com 5.0 ★ de avaliação no Google
+          </p>
+        </div>
+        <div>
+          <h2 class="section-heading">Experiência real e <em>clientes fiéis</em></h2>
+          <p class="section-copy">
+            Mais de 2.500 publicações registrando trabalhos reais no Instagram @loly_nails2000 e atendimento personalizado na Rua da Bahia, no Centro de BH.
+          </p>
+          <a class="btn-primary" style="background: var(--mauve);" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Quero%20reservar%20meu%20hor%C3%A1rio%20na%20Loly%20Nails." target="_blank" rel="noopener">
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div class="container location-grid">
+        <div>
+          <h2 class="section-heading">Visite no <em>Centro de BH</em></h2>
+          <p class="section-copy" style="margin-bottom: 12px;">
+            Localização central na Rua da Bahia, com atendimento até 19h mediante agendamento.
+          </p>
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>Endereço</dt>
+              <dd>Rua da Bahia, 573 — Centro<br />Belo Horizonte — MG, CEP 30160-011</dd>
+            </div>
+            <div class="info-item">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/5531993271137" target="_blank" rel="noopener">(31) 99327-1137</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/loly_nails2000/" target="_blank" rel="noopener">@loly_nails2000</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-shell">
+          <iframe
+            title="Mapa da Loly Nails na Rua da Bahia, Centro, BH"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua+da+Bahia,+573,+Centro,+Belo+Horizonte+-+MG&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Loly Nails · Centro, Belo Horizonte</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/loly_nails2000/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/5531993271137" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5531993271137?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Loly%20Nails%20e%20gostaria%20de%20agendar." target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>

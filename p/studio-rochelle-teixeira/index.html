@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>RT Beauty | Studio Rochelle Teixeira — Nail Studio no Barro Preto, BH</title>
+  <meta name="description" content="Nail &amp; Beauty Studio no Barro Preto em Belo Horizonte. Unhas em gel, manicure e atendimento exclusivo com nota 5.0 no Google." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --espresso-950: #24130E;
+      --espresso-900: #3B2018;
+      --espresso-800: #593429;
+      --gold: #C8A25F;
+      --gold-light: #E2C690;
+      --taupe-bg: #F7F2EC;
+      --taupe-soft: #EDE3D8;
+      --surface: #FFFFFF;
+      --ink: #24130E;
+      --ink-muted: #665047;
+      --ink-on-dark: #FAF6F1;
+      --ink-on-dark-muted: #D7C6B9;
+      --hairline: rgba(36, 19, 14, 0.12);
+      --hairline-dark: rgba(200, 162, 95, 0.25);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--taupe-bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .preview-ribbon {
+      background: #1A0D0A;
+      border-bottom: 1px solid var(--hairline-dark);
+      color: var(--ink-on-dark-muted);
+      font-size: 0.8rem;
+      padding: 9px 16px;
+      text-align: center;
+    }
+    .preview-ribbon strong { color: var(--gold-light); font-weight: 600; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(36, 19, 14, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+    .nav-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 76px; gap: 24px;
+    }
+    .brand { text-decoration: none; display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name {
+      font-family: var(--font-display); font-size: 1.55rem; font-weight: 700;
+      color: var(--gold-light); letter-spacing: 0.04em;
+    }
+    .brand-sub {
+      font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.18em;
+      color: var(--ink-on-dark-muted); margin-top: 2px;
+    }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a {
+      text-decoration: none; color: var(--ink-on-dark-muted); font-size: 0.9rem; font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-cta {
+      text-decoration: none; background: var(--gold); color: #1E100B;
+      padding: 10px 20px; border-radius: 999px; font-size: 0.875rem; font-weight: 700;
+      transition: background 0.2s, transform 0.2s; white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+    .hero {
+      background: radial-gradient(circle at 80% 20%, rgba(200, 162, 95, 0.14), transparent 50%),
+                  linear-gradient(155deg, var(--espresso-950) 0%, var(--espresso-800) 100%);
+      color: var(--ink-on-dark);
+      padding: 68px 0 88px;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: center;
+    }
+    .monogram {
+      display: inline-block; font-family: var(--font-display);
+      font-size: 0.85rem; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold-light); border-bottom: 1px solid var(--hairline-dark);
+      padding-bottom: 6px; margin-bottom: 20px;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+      font-weight: 600; line-height: 1.07; margin-bottom: 20px;
+    }
+    .hero-title em { font-style: italic; color: var(--gold-light); font-weight: 500; }
+    .hero-lead {
+      font-size: 1.05rem; color: var(--ink-on-dark-muted); max-width: 50ch; margin-bottom: 32px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 32px; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; background: var(--gold); color: #1E100B;
+      padding: 15px 28px; border-radius: 999px; font-weight: 700; font-size: 0.95rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .btn-outline-light {
+      display: inline-flex; align-items: center;
+      text-decoration: none; border: 1px solid var(--hairline-dark); color: var(--ink-on-dark);
+      padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+    }
+    .btn-outline-light:hover { border-color: var(--gold-light); color: var(--gold-light); }
+
+    .hero-meta {
+      display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px;
+      border-top: 1px solid var(--hairline-dark);
+      font-size: 0.88rem; color: var(--ink-on-dark-muted);
+    }
+
+    .hero-frame {
+      border-radius: 22px; overflow: hidden; border: 1px solid var(--hairline-dark);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+      aspect-ratio: 4 / 5; background: var(--espresso-900);
+    }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-caption {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 12px; font-size: 0.84rem; color: var(--ink-on-dark-muted);
+    }
+    .hero-caption a { color: var(--gold-light); text-decoration: none; font-weight: 600; }
+
+    .section { padding: 88px 0; }
+    .section-soft { background: var(--taupe-soft); }
+    .section-heading {
+      font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.85rem);
+      font-weight: 600; line-height: 1.12; margin-bottom: 14px;
+    }
+    .section-heading em { font-style: italic; color: var(--espresso-800); }
+    .section-copy { color: var(--ink-muted); max-width: 56ch; margin-bottom: 36px; }
+
+    .ledger { display: grid; gap: 0; border-top: 1px solid var(--hairline); }
+    .ledger-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 24px;
+      padding: 26px 0; border-bottom: 1px solid var(--hairline);
+    }
+    .ledger-row h3 { font-family: var(--font-display); font-size: 1.55rem; font-weight: 600; margin-bottom: 4px; }
+    .ledger-row p { color: var(--ink-muted); font-size: 0.94rem; max-width: 60ch; }
+    .ledger-link {
+      text-decoration: none; color: var(--espresso-800); font-weight: 700; font-size: 0.88rem;
+      white-space: nowrap; border: 1px solid var(--hairline); padding: 10px 18px; border-radius: 999px;
+      background: var(--surface); transition: border-color 0.2s;
+    }
+    .ledger-link:hover { border-color: var(--gold); color: var(--espresso-950); }
+
+    .studio-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    }
+    .quote-card {
+      background: var(--espresso-900); color: var(--ink-on-dark);
+      padding: 40px; border-radius: 22px; border: 1px solid var(--hairline-dark);
+    }
+    .quote-card blockquote {
+      font-family: var(--font-display); font-size: 1.9rem; font-style: italic; line-height: 1.25;
+      margin-bottom: 20px; color: var(--gold-light);
+    }
+    .quote-card p { color: var(--ink-on-dark-muted); font-size: 0.94rem; }
+
+    .location-grid {
+      display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 44px; align-items: center;
+    }
+    .info-list { display: grid; gap: 18px; margin-top: 24px; }
+    .info-item dt {
+      font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em;
+      color: var(--espresso-800); font-weight: 700; margin-bottom: 4px;
+    }
+    .info-item dd { font-size: 0.98rem; color: var(--ink); }
+    .info-item a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    .map-shell {
+      border-radius: 20px; overflow: hidden; border: 1px solid var(--hairline);
+      height: 360px; background: var(--taupe-soft);
+    }
+    .map-shell iframe { width: 100%; height: 100%; border: 0; }
+
+    footer {
+      background: var(--espresso-950); color: var(--ink-on-dark-muted);
+      padding: 28px 0; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--ink-on-dark-muted); text-decoration: none; }
+
+    .wa-float {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      background: #1E9E52; color: #FFF; text-decoration: none;
+      padding: 13px 20px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .studio-grid, .location-grid { grid-template-columns: 1fr; }
+      .ledger-row { flex-direction: column; align-items: flex-start; }
+      .nav-links { display: none; }
+      .hero { padding: 44px 0 64px; }
+      .section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Prévia exclusiva criada pela <strong>HR Web Design</strong> sob medida para <strong>@studiorochelleteixeira_beauty</strong>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#">
+        <span class="brand-name">RT BEAUTY</span>
+        <span class="brand-sub">Rochelle Teixeira · Nail Studio BH</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#studio">O Studio</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+      <a class="nav-cta" href="https://wa.link/8irmjl" target="_blank" rel="noopener">
+        Agendar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="monogram">RT · Barro Preto · Belo Horizonte</span>
+          <h1 class="hero-title">
+            Realçando sua beleza com <em>precisão e sofisticação.</em>
+          </h1>
+          <p class="hero-lead">
+            No Studio Rochelle Teixeira, cada atendimento é pensado para entregar unhas em gel e manicure com acabamento refinado, conforto e atenção aos mínimos detalhes no coração do Barro Preto.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-gold" href="https://wa.link/8irmjl" target="_blank" rel="noopener">
+              Agendar horário pelo WhatsApp
+            </a>
+            <a class="btn-outline-light" href="#servicos">Ver menu de serviços</a>
+          </div>
+          <div class="hero-meta">
+            <span>★ 5.0 (86 avaliações no Google)</span>
+            <span>Denver Business Center · Barro Preto</span>
+            <span>Atendimento até 19h</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-frame">
+            <img src="img/hero.jpg" alt="Unhas em gel com acabamento sofisticado em tons neutros e dourado — RT Beauty BH" />
+          </div>
+          <div class="hero-caption">
+            <span>Nail &amp; Beauty Studio BH</span>
+            <a href="https://www.instagram.com/studiorochelleteixeira_beauty/" target="_blank" rel="noopener">@studiorochelleteixeira_beauty &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <h2 class="section-heading">Menu de <em>Atendimento</em></h2>
+        <p class="section-copy">
+          Estrutura equilibrada, brilho duradouro e cuidado delicado para valorizar a beleza natural das suas mãos.
+        </p>
+
+        <div class="ledger">
+          <article class="ledger-row">
+            <div>
+              <h3>Unhas em Gel</h3>
+              <p>Alongamento e estruturação em gel com acabamento fino, simetria elegante e alta durabilidade para o seu dia a dia.</p>
+            </div>
+            <a class="ledger-link" href="https://wa.link/8irmjl" target="_blank" rel="noopener">Agendar &rarr;</a>
+          </article>
+
+          <article class="ledger-row">
+            <div>
+              <h3>Manicure Tradicional &amp; Cuidados</h3>
+              <p>Cuticulagem precisa, hidratação e esmaltação impecável em ambiente acolhedor e higienizado.</p>
+            </div>
+            <a class="ledger-link" href="https://wa.link/8irmjl" target="_blank" rel="noopener">Agendar &rarr;</a>
+          </article>
+
+          <article class="ledger-row">
+            <div>
+              <h3>Esmaltação &amp; Nail Art Sutil</h3>
+              <p>Composições clássicas, glitter delicado e acabamentos modernos sob medida para ocasiões especiais.</p>
+            </div>
+            <a class="ledger-link" href="https://wa.link/8irmjl" target="_blank" rel="noopener">Agendar &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="section section-soft">
+      <div class="container studio-grid">
+        <div class="quote-card">
+          <blockquote>“Um espaço pensado para você desacelerar e sair com as unhas impecáveis.”</blockquote>
+          <p>RT Beauty · Rochelle Teixeira — Barro Preto, BH</p>
+        </div>
+
+        <div>
+          <h2 class="section-heading">Conforto e padrão <em>5.0 estrelas</em></h2>
+          <p class="section-copy">
+            Localizado no Denver Business Center, na Av. Augusto de Lima, o studio reúne ambiente elegante, materiais esterilizados e 86 avaliações 5 estrelas de clientes satisfeitas em Belo Horizonte.
+          </p>
+          <a class="btn-gold" href="https://wa.link/8irmjl" target="_blank" rel="noopener">
+            Reservar meu horário
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div class="container location-grid">
+        <div>
+          <h2 class="section-heading">Onde <em>estamos</em></h2>
+          <p class="section-copy" style="margin-bottom: 12px;">
+            Fácil acesso no Barro Preto, com agendamento rápido direto no WhatsApp.
+          </p>
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>Endereço</dt>
+              <dd>Av. Augusto de Lima, 1376 — Andar H (Denver Business Center)<br />Barro Preto, Belo Horizonte — MG, 30190-003</dd>
+            </div>
+            <div class="info-item">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/5531971985971" target="_blank" rel="noopener">(31) 97198-5971</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/studiorochelleteixeira_beauty/" target="_blank" rel="noopener">@studiorochelleteixeira_beauty</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-shell">
+          <iframe
+            title="Mapa do Studio Rochelle Teixeira no Barro Preto, BH"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Av.+Augusto+de+Lima,+1376,+Barro+Preto,+Belo+Horizonte+-+MG&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 RT Beauty · Studio Rochelle Teixeira</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/studiorochelleteixeira_beauty/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.link/8irmjl" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.link/8irmjl" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
