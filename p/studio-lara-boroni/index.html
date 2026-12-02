@@ -491,6 +491,57 @@
       text-align: right;
     }
 
+    .editorial-manifesto {
+      background: var(--surface);
+      border: 1px solid rgba(74, 30, 87, 0.14);
+      border-radius: 16px;
+      padding: 44px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .editorial-quote {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3vw, 2.55rem);
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.18;
+      color: var(--ink-dark);
+    }
+
+    .editorial-quote span {
+      display: block;
+      font-family: var(--font-script);
+      font-style: normal;
+      font-size: 1.35em;
+      color: var(--plum-700);
+      margin-top: 8px;
+    }
+
+    .editorial-signoff {
+      padding-top: 20px;
+      border-top: 1px solid var(--hairline-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .editorial-signoff a {
+      color: var(--plum-700);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .editorial-signoff a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
     /* Courses Band */
     .section-dark {
       padding: 96px 0;
@@ -512,45 +563,30 @@
 
     .course-grid {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 56px;
-      align-items: center;
-    }
-
-    .course-frame {
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid var(--hairline-dark);
-      aspect-ratio: 4 / 3;
-      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.42);
-    }
-
-    .course-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .course-highlights {
-      display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      margin: 28px 0 36px;
-      padding-top: 24px;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .syllabus-panel {
       border-top: 1px solid var(--hairline-dark);
     }
 
-    .course-point h3 {
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      margin-bottom: 6px;
+    .syllabus-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hairline-dark);
     }
 
-    .course-point p {
-      font-size: 0.9rem;
+    .syllabus-item h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+
+    .syllabus-item p {
+      font-size: 0.94rem;
       color: var(--ink-on-dark-muted);
     }
 
@@ -858,8 +894,15 @@
 
     <section id="noivas" class="section-lilac">
       <div class="container split-feature">
-        <div class="portrait-frame">
-          <img src="img/bridal-art.jpg" alt="Nail art perolada para noivas com flores esculpidas em 3D" />
+        <div class="editorial-manifesto">
+          <blockquote class="editorial-quote">
+            “Cada detalhe é desenhado à mão para transformar suas unhas em verdadeiras
+            <span>obras de arte.”</span>
+          </blockquote>
+          <div class="editorial-signoff">
+            <span>Lara Boroni · Master Elite Advanced</span>
+            <a href="https://www.instagram.com/studiolaraboroni/" target="_blank" rel="noopener">Ver trabalhos no @studiolaraboroni &rarr;</a>
+          </div>
         </div>
 
         <div>
@@ -898,24 +941,24 @@
             Formação prática com a metodologia <strong>Master Elite Advanced</strong> de Lara Boroni — pensada para nail designers iniciantes e profissionais que desejam dominar Sistema Gel e Acrílico com acabamento de excelência e posicionamento de alto valor.
           </p>
 
-          <div class="course-highlights">
-            <div class="course-point">
-              <h3>Técnica de Precisão</h3>
-              <p>Preparação correta, controle de produto, simetria e acabamento sem infiltrações.</p>
-            </div>
-            <div class="course-point">
-              <h3>Visão Empreendedora</h3>
-              <p>Atendimento de mesa, fidelização e valorização real do seu trabalho em BH.</p>
-            </div>
-          </div>
-
           <a class="btn-gold" href="https://wa.me/5531997598336?text=Ol%C3%A1%20Lara!%20Tenho%20interesse%20nos%20Cursos%20de%20Nail%20Design%20em%20BH." target="_blank" rel="noopener">
             Quero informações sobre as turmas
           </a>
         </div>
 
-        <div class="course-frame">
-          <img src="img/studio-courses.jpg" alt="Ambiente profissional para cursos de Nail Design em Belo Horizonte" />
+        <div class="syllabus-panel">
+          <div class="syllabus-item">
+            <h3>Sistema Gel &amp; Acrílico na Prática</h3>
+            <p>Preparação correta da lâmina, controle de produto, simetria e curvatura natural sem infiltrações.</p>
+          </div>
+          <div class="syllabus-item">
+            <h3>Acabamento &amp; Nail Art Comercial</h3>
+            <p>Lixamento técnico rápido, estrutura fina de alta resistência e decorações que aumentam o ticket médio.</p>
+          </div>
+          <div class="syllabus-item">
+            <h3>Posicionamento &amp; Empreendedorismo</h3>
+            <p>Rotina de mesa, precificação, atendimento de alto padrão e fidelização real de clientes em BH.</p>
+          </div>
         </div>
       </div>
     </section>
